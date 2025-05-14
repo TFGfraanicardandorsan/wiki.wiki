@@ -1,5 +1,3 @@
-# Instalación
-
 1. Clona el repositorio:
    ```bash
    git clone https://github.com/usuario/TFMPermuta.git
