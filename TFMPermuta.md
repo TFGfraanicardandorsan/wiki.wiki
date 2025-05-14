@@ -1,5 +1,3 @@
-# TFMPermuta
-
 PermutasETSII es una aplicación diseñada para gestionar permutas de grupos y asignaturas en un entorno académico. Permite a los estudiantes solicitar, aceptar y gestionar permutas, mientras que los administradores pueden supervisar y validar estas solicitudes.
 
 ## Características
