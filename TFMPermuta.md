@@ -1,3 +1,4 @@
+# Descripción
 PermutasETSII es una aplicación diseñada para gestionar permutas de grupos y asignaturas en un entorno académico. Permite a los estudiantes solicitar, aceptar y gestionar permutas, mientras que los administradores pueden supervisar y validar estas solicitudes.
 
 ## Características
@@ -7,7 +8,7 @@ PermutasETSII es una aplicación diseñada para gestionar permutas de grupos y a
 - Telegram Bot: Integración con Telegram para gestionar incidencias y solicitudes.
 - Estadísticas: Visualización de estadísticas de permutas y solicitudes.
 
-#Instalación
+# Instalación
 
 1. Clona el repositorio:
    ```bash
