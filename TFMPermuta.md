@@ -6,3 +6,22 @@ PermutasETSII es una aplicación diseñada para gestionar permutas de grupos y a
 - Notificaciones: Sistema de notificaciones para mantener a los usuarios informados.
 - Telegram Bot: Integración con Telegram para gestionar incidencias y solicitudes.
 - Estadísticas: Visualización de estadísticas de permutas y solicitudes.
+
+#Instalación
+
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/usuario/TFMPermuta.git
+   cd TFMPermuta
+
+2. Instala las dependencias:
+   ```bash
+   npm install
+3. Configura las variables de entorno:
+
+* Copia el archivo .envSample y renómbralo a .env.
+* Completa las variables de entorno necesarias, como la configuración de la base de datos y las credenciales SSL.
+
+4. Inicia la aplicación
+   ```bash
+   npm start
